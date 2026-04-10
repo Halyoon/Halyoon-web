@@ -1,145 +1,165 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { Button } from "@/components/ui/button";
 import { ArrowRight, TrendingUp, BarChart3, Users, Zap, Activity } from "lucide-react";
 
 export default function Hero() {
   return (
-    <section className="pt-32 pb-20 md:pt-48 md:pb-32 px-6 overflow-hidden relative">
-      <div className="container mx-auto">
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-8 items-center">
-          <motion.div 
-            initial={{ opacity: 0, x: -50 }}
+    <section className="pt-32 pb-20 md:pt-44 md:pb-28 px-6 relative overflow-hidden">
+      <div className="absolute inset-0 pointer-events-none">
+        <div className="absolute top-0 right-0 w-[600px] h-[600px] rounded-full opacity-[0.04]" style={{ background: "radial-gradient(circle, #0A007E, transparent)", transform: "translate(30%, -30%)" }} />
+        <div className="absolute bottom-0 left-0 w-[400px] h-[400px] rounded-full opacity-[0.06]" style={{ background: "radial-gradient(circle, #00BC9E, transparent)", transform: "translate(-20%, 20%)" }} />
+      </div>
+
+      <div className="container mx-auto relative">
+        <div className="grid lg:grid-cols-2 gap-16 items-center">
+          <motion.div
+            initial={{ opacity: 0, x: -40 }}
             animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.8, delay: 0.2 }}
-            className="max-w-2xl"
+            transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
           >
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 mb-8 backdrop-blur-sm">
-              <span className="flex h-2 w-2 rounded-full bg-primary animate-pulse"></span>
-              <span className="text-xs font-medium text-muted-foreground uppercase tracking-wider">Tfole Kids powered by Halyoon</span>
+            <div className="inline-flex items-center gap-2 px-3 py-1.5 mb-8 border text-xs font-semibold uppercase tracking-widest" style={{ borderColor: "#00BC9E", color: "#00BC9E", borderRadius: "2px", background: "rgba(0,188,158,0.06)" }}>
+              <span className="flex h-1.5 w-1.5 rounded-full animate-pulse" style={{ background: "#00BC9E" }} />
+              Tfole Kids — First Use Case Powered by Halyoon
             </div>
-            
-            <h1 className="text-5xl md:text-7xl font-bold text-white leading-[1.1] mb-6 tracking-tight">
-              Turn Social <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent">Trends</span> <br/>
+
+            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold leading-[1.05] mb-6 tracking-tight" style={{ color: "#0A007E" }}>
+              Turn Social <span className="text-transparent bg-clip-text" style={{ backgroundImage: "linear-gradient(135deg, #00BC9E, #5755D9)" }}>Trends</span>{" "}
               Into Channel Growth
             </h1>
-            
-            <p className="text-lg md:text-xl text-muted-foreground mb-10 leading-relaxed max-w-xl">
-              Halyoon is a data-driven social growth engine. We analyze viral patterns across TikTok, Shorts, and Reels to help brands, creators, and media businesses generate proven content at scale.
+
+            <p className="text-lg text-gray-600 mb-8 leading-relaxed max-w-xl font-normal">
+              Halyoon is a data-driven social growth engine that analyzes viral content patterns, classifies winning styles, and uses AI to generate videos that help people and brands build successful social media channels.
             </p>
-            
-            <div className="flex flex-wrap items-center gap-4">
-              <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground h-12 px-8 shadow-[0_0_20px_rgba(var(--primary)/0.4)] transition-all hover:shadow-[0_0_30px_rgba(var(--primary)/0.6)]">
+
+            <div className="flex flex-wrap items-center gap-4 mb-12">
+              <a
+                href="#contact"
+                className="inline-flex items-center gap-2 px-7 py-3.5 text-sm font-semibold text-white transition-all duration-200 hover:opacity-90 hover:-translate-y-0.5 shadow-lg group"
+                style={{ background: "#0A007E", borderRadius: "2px", boxShadow: "0 8px 24px rgba(10,0,126,0.25)" }}
+              >
                 Request Demo
-                <ArrowRight className="ml-2 w-4 h-4" />
-              </Button>
-              <Button size="lg" variant="outline" className="h-12 px-8 border-white/10 bg-white/5 hover:bg-white/10 hover:text-white backdrop-blur-sm">
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
+              </a>
+              <a
+                href="#platform"
+                className="inline-flex items-center gap-2 px-7 py-3.5 text-sm font-semibold border-2 transition-all duration-200 hover:-translate-y-0.5"
+                style={{ color: "#0A007E", borderColor: "#0A007E", borderRadius: "2px" }}
+                onMouseEnter={(e) => { (e.currentTarget as HTMLElement).style.background = "#0A007E"; (e.currentTarget as HTMLElement).style.color = "#fff"; }}
+                onMouseLeave={(e) => { (e.currentTarget as HTMLElement).style.background = "transparent"; (e.currentTarget as HTMLElement).style.color = "#0A007E"; }}
+              >
                 Explore Platform
-              </Button>
+              </a>
+            </div>
+
+            <div className="flex items-center gap-6 text-sm" style={{ color: "#5755D9" }}>
+              {["TikTok", "YouTube Shorts", "Instagram Reels"].map((p) => (
+                <div key={p} className="flex items-center gap-1.5 font-medium">
+                  <span className="w-1.5 h-1.5 rounded-full inline-block" style={{ background: "#00BC9E" }} />
+                  {p}
+                </div>
+              ))}
             </div>
           </motion.div>
 
           <motion.div
-            initial={{ opacity: 0, scale: 0.9 }}
+            initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 1, delay: 0.4, type: "spring", stiffness: 100 }}
-            className="relative lg:h-[600px] flex items-center justify-center"
+            transition={{ duration: 0.9, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
+            className="relative"
           >
-            <div className="absolute inset-0 bg-gradient-to-tr from-primary/10 via-accent/5 to-transparent rounded-3xl blur-2xl"></div>
-            
-            {/* Dashboard Mockup */}
-            <div className="relative w-full max-w-lg mx-auto glass-card rounded-2xl overflow-hidden flex flex-col shadow-[0_0_50px_rgba(0,0,0,0.5)] border-t border-l border-white/10">
-              {/* Header */}
-              <div className="h-12 border-b border-white/5 bg-black/40 flex items-center px-4 gap-2">
+            <div className="absolute -inset-4 rounded-sm opacity-20" style={{ background: "linear-gradient(135deg, #0A007E20, #00BC9E20)" }} />
+
+            <div className="relative bg-white border border-gray-200 shadow-2xl overflow-hidden" style={{ borderRadius: "2px", boxShadow: "0 24px 60px rgba(10,0,126,0.14)" }}>
+              <div className="h-10 border-b border-gray-100 flex items-center px-4 gap-2" style={{ background: "#0A007E" }}>
                 <div className="flex gap-1.5">
-                  <div className="w-3 h-3 rounded-full bg-white/20"></div>
-                  <div className="w-3 h-3 rounded-full bg-white/20"></div>
-                  <div className="w-3 h-3 rounded-full bg-white/20"></div>
+                  <div className="w-3 h-3 rounded-full bg-white/20" />
+                  <div className="w-3 h-3 rounded-full bg-white/20" />
+                  <div className="w-3 h-3 rounded-full bg-white/20" />
                 </div>
-                <div className="ml-4 text-xs text-muted-foreground font-mono bg-white/5 px-2 py-1 rounded flex-1 text-center truncate">
-                  app.halyoon.com/intelligence
-                </div>
+                <div className="ml-3 text-xs font-mono text-white/60 flex-1 text-center">app.halyoon.com/intelligence</div>
               </div>
-              
-              {/* Body */}
-              <div className="p-5 flex-1 bg-black/20 flex flex-col gap-4">
-                <div className="flex items-center justify-between mb-2">
-                  <h3 className="text-sm font-medium text-white flex items-center gap-2">
-                    <TrendingUp className="w-4 h-4 text-primary" /> Active Trend Signals
+
+              <div className="p-5 bg-gray-50/50">
+                <div className="flex items-center justify-between mb-4">
+                  <h3 className="text-sm font-semibold flex items-center gap-2" style={{ color: "#0A007E" }}>
+                    <TrendingUp className="w-4 h-4" style={{ color: "#00BC9E" }} />
+                    Active Trend Signals
                   </h3>
-                  <span className="text-xs text-accent bg-accent/10 px-2 py-0.5 rounded">Live</span>
+                  <span className="text-xs font-semibold px-2 py-0.5" style={{ color: "#00BC9E", background: "rgba(0,188,158,0.1)", borderRadius: "2px" }}>Live</span>
                 </div>
-                
-                <div className="grid grid-cols-2 gap-3">
-                  <div className="bg-white/5 border border-white/5 rounded-lg p-3">
-                    <div className="text-xs text-muted-foreground mb-1">Velocity</div>
-                    <div className="text-lg font-mono text-white flex items-baseline gap-2">
-                      +482% <span className="text-[10px] text-primary">↑ 12h</span>
+
+                <div className="grid grid-cols-2 gap-3 mb-4">
+                  <div className="bg-white border border-gray-100 p-3" style={{ borderRadius: "2px" }}>
+                    <div className="text-xs text-gray-500 mb-1 font-medium">Velocity</div>
+                    <div className="text-xl font-bold flex items-baseline gap-1" style={{ color: "#0A007E" }}>
+                      +482% <span className="text-xs font-normal" style={{ color: "#00BC9E" }}>12h</span>
                     </div>
                   </div>
-                  <div className="bg-white/5 border border-white/5 rounded-lg p-3">
-                    <div className="text-xs text-muted-foreground mb-1">Saturation</div>
-                    <div className="text-lg font-mono text-white">Low</div>
+                  <div className="bg-white border border-gray-100 p-3" style={{ borderRadius: "2px" }}>
+                    <div className="text-xs text-gray-500 mb-1 font-medium">Saturation</div>
+                    <div className="text-xl font-bold" style={{ color: "#E85600" }}>Low</div>
                   </div>
                 </div>
-                
-                <div className="bg-white/5 border border-white/5 rounded-lg p-4 mt-2">
-                  <div className="flex justify-between items-end mb-4">
-                    <div className="text-xs text-muted-foreground">Pattern Recognition</div>
-                    <Activity className="w-4 h-4 text-accent" />
+
+                <div className="bg-white border border-gray-100 p-4 mb-4" style={{ borderRadius: "2px" }}>
+                  <div className="flex justify-between items-center mb-3">
+                    <span className="text-xs font-medium text-gray-500">Pattern Recognition</span>
+                    <Activity className="w-4 h-4" style={{ color: "#5755D9" }} />
                   </div>
-                  <div className="h-16 flex items-end gap-1">
-                    {[40, 25, 60, 30, 80, 45, 90, 65, 100].map((h, i) => (
-                      <motion.div 
+                  <div className="h-14 flex items-end gap-1">
+                    {[40, 25, 60, 30, 80, 45, 90, 65, 100, 72, 55, 88].map((h, i) => (
+                      <motion.div
                         key={i}
-                        initial={{ height: "0%" }}
+                        initial={{ height: "10%" }}
                         animate={{ height: `${h}%` }}
-                        transition={{ duration: 1.5, delay: 0.5 + (i * 0.1), repeat: Infinity, repeatType: "reverse" }}
-                        className="flex-1 bg-gradient-to-t from-primary/50 to-accent rounded-t-sm"
+                        transition={{ duration: 2, delay: 0.3 + i * 0.08, repeat: Infinity, repeatType: "reverse", ease: "easeInOut" }}
+                        className="flex-1 rounded-sm"
+                        style={{ background: i % 3 === 0 ? "#0A007E" : i % 3 === 1 ? "#00BC9E" : "#5755D9", opacity: 0.7 + (h / 100) * 0.3 }}
                       />
                     ))}
                   </div>
                 </div>
 
-                <div className="mt-2 flex items-center gap-3 bg-primary/10 border border-primary/20 rounded-lg p-3">
-                  <div className="w-8 h-8 rounded bg-primary/20 flex items-center justify-center">
-                    <Zap className="w-4 h-4 text-primary" />
+                <div className="flex items-center gap-3 p-3 border" style={{ background: "rgba(0,188,158,0.06)", borderColor: "#00BC9E", borderRadius: "2px" }}>
+                  <div className="w-8 h-8 flex items-center justify-center" style={{ background: "#00BC9E", borderRadius: "2px" }}>
+                    <Zap className="w-4 h-4 text-white" />
                   </div>
                   <div className="flex-1">
-                    <div className="text-xs font-medium text-white">AI Generation Ready</div>
-                    <div className="text-[10px] text-muted-foreground">Pattern matched. 3 variations available.</div>
+                    <div className="text-xs font-semibold" style={{ color: "#0A007E" }}>AI Generation Ready</div>
+                    <div className="text-[10px] text-gray-500">Pattern matched. 3 variations available.</div>
                   </div>
-                  <Button size="sm" className="h-7 text-[10px] bg-primary text-white">Generate</Button>
+                  <button className="px-3 py-1.5 text-[11px] font-semibold text-white" style={{ background: "#0A007E", borderRadius: "2px" }}>Generate</button>
                 </div>
               </div>
             </div>
-            
-            {/* Floating Elements */}
-            <motion.div 
-              animate={{ y: [0, -10, 0] }}
+
+            <motion.div
+              animate={{ y: [0, -8, 0] }}
               transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-              className="absolute -right-6 top-20 glass-card p-3 rounded-lg flex items-center gap-3 border border-white/10"
+              className="absolute -right-4 top-16 bg-white border border-gray-200 p-3 flex items-center gap-3 shadow-lg"
+              style={{ borderRadius: "2px" }}
             >
-              <div className="w-8 h-8 bg-accent/20 rounded-full flex items-center justify-center">
-                <BarChart3 className="w-4 h-4 text-accent" />
+              <div className="w-8 h-8 flex items-center justify-center" style={{ background: "rgba(0,188,158,0.12)", borderRadius: "2px" }}>
+                <BarChart3 className="w-4 h-4" style={{ color: "#00BC9E" }} />
               </div>
               <div>
-                <div className="text-xs font-medium text-white">Engagement</div>
-                <div className="text-xs text-accent font-mono">+12.4M</div>
+                <div className="text-xs font-semibold" style={{ color: "#0A007E" }}>Engagement</div>
+                <div className="text-xs font-bold" style={{ color: "#00BC9E" }}>+12.4M</div>
               </div>
             </motion.div>
-            
-            <motion.div 
-              animate={{ y: [0, 10, 0] }}
+
+            <motion.div
+              animate={{ y: [0, 8, 0] }}
               transition={{ duration: 5, repeat: Infinity, ease: "easeInOut", delay: 1 }}
-              className="absolute -left-8 bottom-32 glass-card p-3 rounded-lg flex items-center gap-3 border border-white/10"
+              className="absolute -left-4 bottom-24 bg-white border border-gray-200 p-3 flex items-center gap-3 shadow-lg"
+              style={{ borderRadius: "2px" }}
             >
-              <div className="w-8 h-8 bg-primary/20 rounded-full flex items-center justify-center">
-                <Users className="w-4 h-4 text-primary" />
+              <div className="w-8 h-8 flex items-center justify-center" style={{ background: "rgba(10,0,126,0.08)", borderRadius: "2px" }}>
+                <Users className="w-4 h-4" style={{ color: "#0A007E" }} />
               </div>
               <div>
-                <div className="text-xs font-medium text-white">Audience Match</div>
-                <div className="text-xs text-primary font-mono">94.2%</div>
+                <div className="text-xs font-semibold" style={{ color: "#0A007E" }}>Audience Match</div>
+                <div className="text-xs font-bold" style={{ color: "#5755D9" }}>94.2%</div>
               </div>
             </motion.div>
           </motion.div>

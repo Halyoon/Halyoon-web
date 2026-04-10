@@ -1,106 +1,100 @@
-import React from "react";
-import { motion } from "framer-motion";
-import { useInView } from "framer-motion";
-import { useRef } from "react";
+import React, { useRef } from "react";
+import { motion, useInView } from "framer-motion";
 import { X, Check } from "lucide-react";
 
 const comparisons = [
-  { label: "Just Analytics", what: "Shows you numbers", missing: "Doesn't tell you what to do with them" },
+  { label: "Analytics Tools", what: "Shows you numbers", missing: "Doesn't tell you what content to create from them" },
   { label: "Social Listening", what: "Monitors mentions", missing: "Can't generate content from insights" },
   { label: "AI Video Tools", what: "Creates videos from prompts", missing: "Has no trend or performance intelligence" },
-  { label: "Creator Research Tools", what: "Finds influencers", missing: "Doesn't build a repeatable growth system" },
+  { label: "Creator Research", what: "Finds influencers", missing: "Doesn't build a repeatable growth system" },
 ];
 
-const halyoonDifference = [
-  "Collects and structures real viral social data",
-  "Classifies channels, styles, and categories intelligently",
-  "Recommends what will work based on actual patterns",
-  "Generates AI video content grounded in winning formats",
-  "Feeds performance back into the system to keep improving",
+const halyoonDiff = [
+  "Collects and structures real viral social data across all major platforms",
+  "Classifies channels, styles, and content categories with AI precision",
+  "Recommends what will work based on actual performance patterns",
+  "Generates AI video content grounded in proven winning formats",
+  "Feeds performance back into the system to keep improving automatically",
   "Powers full media products like Tfole Kids end-to-end",
 ];
 
 export default function WhyHalyoon() {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: "-100px" });
+  const isInView = useInView(ref, { once: true, margin: "-80px" });
 
   return (
-    <section className="py-28 px-6 relative">
-      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-primary/3 to-transparent pointer-events-none" />
+    <section className="py-24 px-6 bg-white">
       <div className="container mx-auto">
         <motion.div
           ref={ref}
-          initial={{ opacity: 0, y: 40 }}
+          initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-          className="max-w-3xl mx-auto text-center mb-20"
+          transition={{ duration: 0.7 }}
+          className="max-w-3xl mx-auto text-center mb-16"
         >
-          <span className="inline-block text-xs font-semibold uppercase tracking-widest text-primary mb-4 px-3 py-1 rounded-full bg-primary/10 border border-primary/20">
+          <div className="inline-block text-xs font-semibold uppercase tracking-widest px-3 py-1.5 mb-5" style={{ color: "#0A007E", background: "rgba(10,0,126,0.06)", borderRadius: "2px" }}>
             Why Halyoon
-          </span>
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">
+          </div>
+          <h2 className="text-4xl md:text-5xl font-bold mb-5 leading-tight" style={{ color: "#0A007E" }}>
             Not a Tool.{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent">
-              An Operating System for Growth
-            </span>
+            <span className="text-transparent bg-clip-text" style={{ backgroundImage: "linear-gradient(135deg, #0A007E, #5755D9, #00BC9E)" }}>An Operating System for Growth</span>
           </h2>
-          <p className="text-lg text-muted-foreground leading-relaxed">
-            Every other product solves one piece of the puzzle. Halyoon integrates the entire lifecycle — from data to creation to optimization.
+          <p className="text-lg text-gray-600 leading-relaxed">
+            Every other product solves one piece. Halyoon integrates the entire lifecycle — from data to creation to optimization.
           </p>
         </motion.div>
 
-        <div className="grid lg:grid-cols-2 gap-8 items-start">
+        <div className="grid lg:grid-cols-2 gap-6 items-start">
           <motion.div
-            initial={{ opacity: 0, x: -40 }}
+            initial={{ opacity: 0, x: -30 }}
             animate={isInView ? { opacity: 1, x: 0 } : {}}
-            transition={{ duration: 0.8, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
-            className="space-y-4"
+            transition={{ duration: 0.7, delay: 0.15 }}
+            className="space-y-3"
           >
-            <h3 className="text-xl font-bold text-white mb-6">The competition falls short</h3>
+            <h3 className="text-lg font-bold mb-5" style={{ color: "#0A007E" }}>The competition falls short</h3>
             {comparisons.map((item) => (
-              <div key={item.label} className="glass-card rounded-xl p-5 border-l-2 border-l-destructive/40">
-                <div className="flex items-start gap-3 mb-2">
-                  <X className="w-4 h-4 text-red-400 mt-0.5 flex-shrink-0" />
+              <div key={item.label} className="bg-gray-50 border border-gray-200 p-4" style={{ borderRadius: "2px", borderLeft: "3px solid #E85600" }}>
+                <div className="flex items-start gap-3 mb-1.5">
+                  <X className="w-4 h-4 mt-0.5 flex-shrink-0" style={{ color: "#E85600" }} />
                   <div>
-                    <span className="text-sm font-semibold text-white">{item.label}</span>
-                    <span className="text-xs text-muted-foreground ml-2">— {item.what}</span>
+                    <span className="text-sm font-semibold" style={{ color: "#0A007E" }}>{item.label}</span>
+                    <span className="text-xs text-gray-500 ml-2">— {item.what}</span>
                   </div>
                 </div>
-                <p className="text-xs text-muted-foreground pl-7">{item.missing}</p>
+                <p className="text-xs text-gray-400 pl-7">{item.missing}</p>
               </div>
             ))}
           </motion.div>
 
           <motion.div
-            initial={{ opacity: 0, x: 40 }}
+            initial={{ opacity: 0, x: 30 }}
             animate={isInView ? { opacity: 1, x: 0 } : {}}
-            transition={{ duration: 0.8, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
-            className="glass-card rounded-2xl p-8 border border-primary/20 relative overflow-hidden"
+            transition={{ duration: 0.7, delay: 0.25 }}
+            className="p-7 relative overflow-hidden"
+            style={{ background: "#0A007E", borderRadius: "2px" }}
           >
-            <div className="absolute inset-0 bg-gradient-to-br from-primary/8 via-transparent to-accent/5 pointer-events-none rounded-2xl" />
+            <div className="absolute inset-0 opacity-10" style={{ background: "radial-gradient(circle at 80% 20%, #00BC9E, transparent)" }} />
             <div className="relative z-10">
-              <div className="flex items-center gap-3 mb-8">
-                <div className="w-10 h-10 rounded-xl bg-primary/20 border border-primary/30 flex items-center justify-center">
-                  <span className="text-sm font-black text-primary">H</span>
-                </div>
+              <div className="flex items-center gap-3 mb-7">
+                <div className="w-10 h-10 flex items-center justify-center font-black text-sm" style={{ background: "rgba(0,188,158,0.2)", color: "#00BC9E", borderRadius: "2px" }}>H</div>
                 <div>
-                  <h3 className="text-lg font-bold text-white">Halyoon is different</h3>
-                  <p className="text-xs text-muted-foreground">Integrated social growth infrastructure</p>
+                  <h3 className="text-base font-bold text-white">Halyoon is different</h3>
+                  <p className="text-xs text-white/50">Integrated social growth infrastructure</p>
                 </div>
               </div>
               <div className="space-y-4">
-                {halyoonDifference.map((item, i) => (
+                {halyoonDiff.map((item, i) => (
                   <motion.div
                     key={item}
-                    initial={{ opacity: 0, x: 20 }}
+                    initial={{ opacity: 0, x: 15 }}
                     animate={isInView ? { opacity: 1, x: 0 } : {}}
-                    transition={{ duration: 0.5, delay: 0.4 + i * 0.08, ease: [0.16, 1, 0.3, 1] }}
+                    transition={{ duration: 0.4, delay: 0.3 + i * 0.07 }}
                     className="flex items-start gap-3"
                   >
-                    <div className="w-5 h-5 rounded-full bg-primary/20 border border-primary/30 flex items-center justify-center flex-shrink-0 mt-0.5">
-                      <Check className="w-3 h-3 text-primary" />
+                    <div className="w-5 h-5 flex items-center justify-center flex-shrink-0 mt-0.5" style={{ background: "rgba(0,188,158,0.2)", borderRadius: "50%" }}>
+                      <Check className="w-3 h-3" style={{ color: "#00BC9E" }} />
                     </div>
-                    <p className="text-sm text-white leading-relaxed">{item}</p>
+                    <p className="text-sm text-white/80 leading-relaxed">{item}</p>
                   </motion.div>
                 ))}
               </div>

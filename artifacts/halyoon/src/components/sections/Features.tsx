@@ -1,46 +1,42 @@
-import React from "react";
-import { motion } from "framer-motion";
-import { useInView } from "framer-motion";
-import { useRef } from "react";
+import React, { useRef } from "react";
+import { motion, useInView } from "framer-motion";
 import { Flame, Library, UserCheck, Palette, Wand2, Film, SlidersHorizontal, RotateCcw, MapPin, Rocket } from "lucide-react";
 
 const features = [
-  { icon: Flame, title: "Viral Trend Intelligence", desc: "Real-time detection of emerging trends before they peak.", color: "primary" },
-  { icon: Library, title: "Cross-Platform Channel Library", desc: "Searchable database of channels across TikTok, Reels, and Shorts.", color: "accent" },
-  { icon: UserCheck, title: "Influencer Classification", desc: "Automated tagging of creators by niche, style, and performance tier.", color: "primary" },
-  { icon: Palette, title: "Category & Style Analysis", desc: "Deep content categorization across formats, tones, and visual styles.", color: "accent" },
-  { icon: Wand2, title: "AI Prompt-to-Video Workflow", desc: "Turn a text prompt into a production-ready video using proven patterns.", color: "primary" },
-  { icon: Film, title: "Reference-to-Video Generation", desc: "Use any viral video as a style reference to generate original content.", color: "accent" },
-  { icon: SlidersHorizontal, title: "Recommendation Optimization", desc: "Smart ranking of content formats and strategies by predicted performance.", color: "primary" },
-  { icon: RotateCcw, title: "Feedback-Based Learning Loop", desc: "Performance signals continuously refine the recommendation engine.", color: "accent" },
-  { icon: MapPin, title: "Arabic-First / MENA Insights", desc: "Specialized trend data and models for the Arabic-speaking market.", color: "primary" },
-  { icon: Rocket, title: "Scalable Content Engine", desc: "Built to generate and manage content at enterprise scale.", color: "accent" },
+  { icon: Flame, title: "Viral Trend Intelligence", desc: "Real-time detection of emerging trends before they peak.", color: "#0A007E" },
+  { icon: Library, title: "Cross-Platform Channel Library", desc: "Searchable database of channels across TikTok, Reels, and Shorts.", color: "#00BC9E" },
+  { icon: UserCheck, title: "Influencer Classification", desc: "Automated tagging of creators by niche, style, and performance tier.", color: "#5755D9" },
+  { icon: Palette, title: "Category & Style Analysis", desc: "Deep content categorization across formats, tones, and visual styles.", color: "#E85600" },
+  { icon: Wand2, title: "AI Prompt-to-Video Workflow", desc: "Turn a text prompt into a production-ready video using proven patterns.", color: "#0A007E" },
+  { icon: Film, title: "Reference-to-Video Generation", desc: "Use any viral video as a style reference to generate original content.", color: "#00BC9E" },
+  { icon: SlidersHorizontal, title: "Recommendation Optimization", desc: "Smart ranking of content formats by predicted performance.", color: "#5755D9" },
+  { icon: RotateCcw, title: "Feedback-Based Learning Loop", desc: "Performance signals continuously refine the recommendation engine.", color: "#E85600" },
+  { icon: MapPin, title: "Arabic-First / MENA Insights", desc: "Specialized trend data and models for the Arabic-speaking market.", color: "#0A007E" },
+  { icon: Rocket, title: "Scalable Content Engine", desc: "Built to generate and manage content at enterprise scale.", color: "#00BC9E" },
 ];
 
 export default function Features() {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: "-100px" });
+  const isInView = useInView(ref, { once: true, margin: "-80px" });
 
   return (
-    <section id="features" className="py-28 px-6">
+    <section id="features" className="py-24 px-6" style={{ background: "#F8F8FC" }}>
       <div className="container mx-auto">
         <motion.div
           ref={ref}
-          initial={{ opacity: 0, y: 40 }}
+          initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-          className="max-w-3xl mx-auto text-center mb-20"
+          transition={{ duration: 0.7 }}
+          className="max-w-3xl mx-auto text-center mb-16"
         >
-          <span className="inline-block text-xs font-semibold uppercase tracking-widest text-primary mb-4 px-3 py-1 rounded-full bg-primary/10 border border-primary/20">
+          <div className="inline-block text-xs font-semibold uppercase tracking-widest px-3 py-1.5 mb-5" style={{ color: "#5755D9", background: "rgba(87,85,217,0.08)", borderRadius: "2px" }}>
             Platform Features
-          </span>
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">
+          </div>
+          <h2 className="text-4xl md:text-5xl font-bold mb-5 leading-tight" style={{ color: "#0A007E" }}>
             Everything You Need to{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent">
-              Own Your Niche
-            </span>
+            <span className="text-transparent bg-clip-text" style={{ backgroundImage: "linear-gradient(135deg, #5755D9, #00BC9E)" }}>Own Your Niche</span>
           </h2>
-          <p className="text-lg text-muted-foreground leading-relaxed">
+          <p className="text-lg text-gray-600 leading-relaxed">
             Halyoon's platform is built from the ground up to give growth teams, brands, and media businesses an unfair advantage.
           </p>
         </motion.div>
@@ -49,19 +45,17 @@ export default function Features() {
           {features.map((feature, i) => (
             <motion.div
               key={feature.title}
-              initial={{ opacity: 0, y: 30 }}
+              initial={{ opacity: 0, y: 20 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.6, delay: i * 0.06, ease: [0.16, 1, 0.3, 1] }}
-              className={`glass-card rounded-2xl p-5 group hover:-translate-y-1 transition-all duration-300
-                ${feature.color === "primary" ? "hover:border-primary/20 hover:shadow-[0_0_20px_hsl(var(--primary)/0.1)]" : "hover:border-accent/20 hover:shadow-[0_0_20px_hsl(var(--accent)/0.1)]"}`}
+              transition={{ duration: 0.5, delay: i * 0.06 }}
+              className="bg-white border border-gray-200 p-5 group hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 cursor-default"
+              style={{ borderRadius: "2px" }}
             >
-              <div className={`w-9 h-9 rounded-lg mb-4 flex items-center justify-center
-                ${feature.color === "primary" ? "bg-primary/15 border border-primary/25 group-hover:bg-primary/25" : "bg-accent/15 border border-accent/25 group-hover:bg-accent/25"}
-                transition-colors duration-300`}>
-                <feature.icon className={`w-4 h-4 ${feature.color === "primary" ? "text-primary" : "text-accent"}`} />
+              <div className="w-9 h-9 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform" style={{ background: `${feature.color}0F`, borderRadius: "2px" }}>
+                <feature.icon className="w-4 h-4" style={{ color: feature.color }} />
               </div>
-              <h3 className="text-sm font-semibold text-white mb-2 leading-snug">{feature.title}</h3>
-              <p className="text-xs text-muted-foreground leading-relaxed">{feature.desc}</p>
+              <h3 className="text-sm font-bold mb-2 leading-snug" style={{ color: "#0A007E" }}>{feature.title}</h3>
+              <p className="text-xs text-gray-500 leading-relaxed">{feature.desc}</p>
             </motion.div>
           ))}
         </div>

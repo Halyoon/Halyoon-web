@@ -1,63 +1,68 @@
-import React from "react";
-import { motion } from "framer-motion";
-import { useInView } from "framer-motion";
-import { useRef } from "react";
-import { Button } from "@/components/ui/button";
+import React, { useRef } from "react";
+import { motion, useInView } from "framer-motion";
 import { ArrowRight, Calendar, Mail } from "lucide-react";
 
 export default function FinalCTA() {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: "-100px" });
+  const isInView = useInView(ref, { once: true, margin: "-80px" });
 
   return (
-    <section id="contact" className="py-28 px-6 relative overflow-hidden">
-      <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] rounded-full bg-primary/8 blur-[100px]" />
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] rounded-full bg-accent/6 blur-[80px]" />
+    <section id="contact" className="py-24 px-6 relative overflow-hidden" style={{ background: "#0A007E" }}>
+      <div className="absolute inset-0 pointer-events-none overflow-hidden">
+        <div className="absolute top-0 right-0 w-[500px] h-[500px] rounded-full opacity-10" style={{ background: "radial-gradient(circle, #00BC9E, transparent)", transform: "translate(20%, -20%)" }} />
+        <div className="absolute bottom-0 left-0 w-[400px] h-[400px] rounded-full opacity-8" style={{ background: "radial-gradient(circle, #5755D9, transparent)", transform: "translate(-20%, 20%)" }} />
+        <div className="absolute inset-0" style={{ backgroundImage: "repeating-linear-gradient(0deg, transparent, transparent 39px, rgba(255,255,255,0.02) 39px, rgba(255,255,255,0.02) 40px), repeating-linear-gradient(90deg, transparent, transparent 39px, rgba(255,255,255,0.02) 39px, rgba(255,255,255,0.02) 40px)" }} />
       </div>
-      <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent" />
 
-      <div className="container mx-auto">
+      <div className="container mx-auto relative z-10">
         <motion.div
           ref={ref}
-          initial={{ opacity: 0, y: 50 }}
+          initial={{ opacity: 0, y: 40 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
-          className="max-w-4xl mx-auto text-center relative z-10"
+          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+          className="max-w-4xl mx-auto text-center"
         >
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/25 mb-8">
-            <div className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-            <span className="text-xs font-semibold uppercase tracking-widest text-primary">Ready to Scale</span>
+          <div className="inline-flex items-center gap-2 px-4 py-2 mb-8 border" style={{ borderColor: "rgba(0,188,158,0.4)", background: "rgba(0,188,158,0.08)", borderRadius: "2px" }}>
+            <span className="w-1.5 h-1.5 rounded-full animate-pulse" style={{ background: "#00BC9E" }} />
+            <span className="text-xs font-bold uppercase tracking-widest" style={{ color: "#00BC9E" }}>Ready to Scale</span>
           </div>
 
           <h2 className="text-4xl md:text-6xl font-bold text-white mb-6 leading-[1.1] tracking-tight">
             Build Your Next{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-sky-400 to-accent">
-              Social Growth Engine
-            </span>{" "}
+            <span className="text-transparent bg-clip-text" style={{ backgroundImage: "linear-gradient(135deg, #00BC9E, #41E9CD)" }}>Social Growth Engine</span>{" "}
             With Halyoon
           </h2>
 
-          <p className="text-lg md:text-xl text-muted-foreground mb-10 max-w-2xl mx-auto leading-relaxed">
+          <p className="text-lg text-white/65 mb-10 max-w-2xl mx-auto leading-relaxed">
             Use Halyoon to discover viral patterns, generate content intelligently, and power new media products like Tfole Kids. The platform is ready — your channel growth strategy starts here.
           </p>
 
-          <div className="flex flex-wrap items-center justify-center gap-4 mb-16">
-            <Button size="lg" className="h-14 px-10 text-base bg-primary hover:bg-primary/90 text-primary-foreground shadow-[0_0_30px_hsl(var(--primary)/0.4)] hover:shadow-[0_0_50px_hsl(var(--primary)/0.6)] transition-all duration-300 group">
-              <Calendar className="mr-2 w-5 h-5" />
+          <div className="flex flex-wrap items-center justify-center gap-4 mb-14">
+            <a
+              href="#"
+              className="inline-flex items-center gap-2 px-8 py-4 text-sm font-bold text-white transition-all duration-200 hover:opacity-90 hover:-translate-y-0.5 group"
+              style={{ background: "#00BC9E", borderRadius: "50px" }}
+            >
+              <Calendar className="w-5 h-5" />
               Book a Demo
-              <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
-            </Button>
-            <Button size="lg" variant="outline" className="h-14 px-10 text-base border-white/10 bg-white/5 hover:bg-white/10 hover:text-white backdrop-blur-sm transition-all duration-300 group">
-              <Mail className="mr-2 w-5 h-5" />
+              <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
+            </a>
+            <a
+              href="#"
+              className="inline-flex items-center gap-2 px-8 py-4 text-sm font-bold transition-all duration-200 hover:-translate-y-0.5 border-2"
+              style={{ color: "white", borderColor: "rgba(255,255,255,0.3)", borderRadius: "2px" }}
+              onMouseEnter={(e) => { (e.currentTarget as HTMLElement).style.borderColor = "rgba(255,255,255,0.7)"; (e.currentTarget as HTMLElement).style.background = "rgba(255,255,255,0.08)"; }}
+              onMouseLeave={(e) => { (e.currentTarget as HTMLElement).style.borderColor = "rgba(255,255,255,0.3)"; (e.currentTarget as HTMLElement).style.background = "transparent"; }}
+            >
+              <Mail className="w-5 h-5" />
               Contact Us
-            </Button>
+            </a>
           </div>
 
-          <div className="flex flex-wrap items-center justify-center gap-8 text-sm text-muted-foreground">
+          <div className="flex flex-wrap items-center justify-center gap-8 text-sm text-white/45">
             {["No commitment required", "Tailored onboarding", "For teams of any size"].map((item) => (
               <div key={item} className="flex items-center gap-2">
-                <div className="w-1.5 h-1.5 rounded-full bg-primary" />
+                <span className="w-1.5 h-1.5 rounded-full" style={{ background: "#00BC9E" }} />
                 {item}
               </div>
             ))}

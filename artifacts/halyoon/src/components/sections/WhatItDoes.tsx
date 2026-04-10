@@ -1,7 +1,5 @@
-import React from "react";
-import { motion } from "framer-motion";
-import { useInView } from "framer-motion";
-import { useRef } from "react";
+import React, { useRef } from "react";
+import { motion, useInView } from "framer-motion";
 import { Database, Search, Video, RefreshCw } from "lucide-react";
 
 const pillars = [
@@ -9,11 +7,8 @@ const pillars = [
     icon: Database,
     number: "01",
     title: "Data Layer",
-    color: "primary",
-    colorClass: "text-primary",
-    bgClass: "bg-primary/10",
-    borderClass: "border-primary/20",
-    glowClass: "group-hover:shadow-[0_0_30px_hsl(var(--primary)/0.15)]",
+    accentColor: "#0A007E",
+    bgColor: "rgba(10,0,126,0.06)",
     desc: "Continuously collects influencer, channel, and viral video data across TikTok, YouTube Shorts, and Instagram Reels — structured, labeled, and ready for intelligence extraction.",
     tags: ["TikTok", "YouTube Shorts", "Instagram Reels"],
   },
@@ -21,11 +16,8 @@ const pillars = [
     icon: Search,
     number: "02",
     title: "Search & Recommendation Engine",
-    color: "accent",
-    colorClass: "text-accent",
-    bgClass: "bg-accent/10",
-    borderClass: "border-accent/20",
-    glowClass: "group-hover:shadow-[0_0_30px_hsl(var(--accent)/0.15)]",
+    accentColor: "#00BC9E",
+    bgColor: "rgba(0,188,158,0.06)",
     desc: "Finds similar channels, top-performing content patterns, categories, formats, and styles most likely to work — intelligently ranked for any target audience or vertical.",
     tags: ["Pattern Matching", "Category Analysis", "Style Ranking"],
   },
@@ -33,11 +25,8 @@ const pillars = [
     icon: Video,
     number: "03",
     title: "AI Video Generation",
-    color: "primary",
-    colorClass: "text-primary",
-    bgClass: "bg-primary/10",
-    borderClass: "border-primary/20",
-    glowClass: "group-hover:shadow-[0_0_30px_hsl(var(--primary)/0.15)]",
+    accentColor: "#5755D9",
+    bgColor: "rgba(87,85,217,0.06)",
     desc: "Generates new videos based on reference videos, natural language prompts, content style and category, and selected AI model parameters — at scale.",
     tags: ["Prompt-to-Video", "Reference-Based", "Multi-Model"],
   },
@@ -45,11 +34,8 @@ const pillars = [
     icon: RefreshCw,
     number: "04",
     title: "Feedback Loop",
-    color: "accent",
-    colorClass: "text-accent",
-    bgClass: "bg-accent/10",
-    borderClass: "border-accent/20",
-    glowClass: "group-hover:shadow-[0_0_30px_hsl(var(--accent)/0.15)]",
+    accentColor: "#E85600",
+    bgColor: "rgba(232,86,0,0.06)",
     desc: "Re-fetches channel and performance data to continuously improve recommendations, refine prompt quality, and optimize AI model parameters through real-world feedback.",
     tags: ["Performance Learning", "Prompt Optimization", "Continuous Improvement"],
   },
@@ -57,54 +43,53 @@ const pillars = [
 
 export default function WhatItDoes() {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: "-100px" });
+  const isInView = useInView(ref, { once: true, margin: "-80px" });
 
   return (
-    <section id="platform" className="py-28 px-6">
+    <section id="platform" className="py-24 px-6 bg-white">
       <div className="container mx-auto">
         <motion.div
           ref={ref}
-          initial={{ opacity: 0, y: 40 }}
+          initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-          className="max-w-3xl mx-auto text-center mb-20"
+          transition={{ duration: 0.7 }}
+          className="max-w-3xl mx-auto text-center mb-16"
         >
-          <span className="inline-block text-xs font-semibold uppercase tracking-widest text-primary mb-4 px-3 py-1 rounded-full bg-primary/10 border border-primary/20">
+          <div className="inline-block text-xs font-semibold uppercase tracking-widest px-3 py-1.5 mb-5" style={{ color: "#0A007E", background: "rgba(10,0,126,0.06)", borderRadius: "2px" }}>
             What Halyoon Does
-          </span>
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">
+          </div>
+          <h2 className="text-4xl md:text-5xl font-bold mb-5 leading-tight" style={{ color: "#0A007E" }}>
             Four Core Pillars of{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent">
-              Social Growth Intelligence
-            </span>
+            <span className="text-transparent bg-clip-text" style={{ backgroundImage: "linear-gradient(135deg, #0A007E, #00BC9E)" }}>Social Growth Intelligence</span>
           </h2>
-          <p className="text-lg text-muted-foreground leading-relaxed">
+          <p className="text-lg text-gray-600 leading-relaxed">
             Each layer works in concert — from raw data collection to AI-generated output, continuously refined by performance signal.
           </p>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 gap-6">
+        <div className="grid md:grid-cols-2 gap-5">
           {pillars.map((pillar, i) => (
             <motion.div
               key={pillar.title}
-              initial={{ opacity: 0, y: 40 }}
+              initial={{ opacity: 0, y: 25 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.7, delay: i * 0.15, ease: [0.16, 1, 0.3, 1] }}
-              className={`glass-card rounded-2xl p-8 group transition-all duration-500 ${pillar.glowClass} hover:-translate-y-1`}
+              transition={{ duration: 0.6, delay: i * 0.12 }}
+              className="bg-white border border-gray-200 p-7 group hover:shadow-lg transition-all duration-300 hover:-translate-y-0.5"
+              style={{ borderRadius: "2px", borderLeftWidth: "3px", borderLeftColor: pillar.accentColor }}
             >
               <div className="flex items-start gap-5">
-                <div className={`w-12 h-12 rounded-xl ${pillar.bgClass} border ${pillar.borderClass} flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300`}>
-                  <pillar.icon className={`w-6 h-6 ${pillar.colorClass}`} />
+                <div className="w-12 h-12 flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform" style={{ background: pillar.bgColor, borderRadius: "2px" }}>
+                  <pillar.icon className="w-6 h-6" style={{ color: pillar.accentColor }} />
                 </div>
                 <div className="flex-1">
                   <div className="flex items-center gap-3 mb-3">
-                    <span className={`text-xs font-mono font-bold ${pillar.colorClass} opacity-60`}>{pillar.number}</span>
-                    <h3 className="text-xl font-bold text-white">{pillar.title}</h3>
+                    <span className="text-xs font-mono font-bold opacity-40" style={{ color: pillar.accentColor }}>{pillar.number}</span>
+                    <h3 className="text-lg font-bold" style={{ color: "#0A007E" }}>{pillar.title}</h3>
                   </div>
-                  <p className="text-muted-foreground leading-relaxed mb-5">{pillar.desc}</p>
+                  <p className="text-gray-600 leading-relaxed text-sm mb-4">{pillar.desc}</p>
                   <div className="flex flex-wrap gap-2">
                     {pillar.tags.map((tag) => (
-                      <span key={tag} className={`text-xs px-2 py-1 rounded-full ${pillar.bgClass} ${pillar.colorClass} border ${pillar.borderClass} font-medium`}>
+                      <span key={tag} className="text-xs px-2.5 py-1 font-medium" style={{ background: pillar.bgColor, color: pillar.accentColor, borderRadius: "2px" }}>
                         {tag}
                       </span>
                     ))}

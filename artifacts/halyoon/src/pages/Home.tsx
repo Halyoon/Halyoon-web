@@ -14,28 +14,29 @@ import Footer from "@/components/sections/Footer";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-background text-foreground overflow-hidden selection:bg-primary/30 selection:text-primary-foreground relative">
-      <div className="fixed inset-0 pointer-events-none z-0">
-        <div className="absolute top-[-20%] left-[-10%] w-[50%] h-[50%] bg-primary/10 rounded-full blur-[120px]" />
-        <div className="absolute bottom-[-20%] right-[-10%] w-[50%] h-[50%] bg-accent/10 rounded-full blur-[120px]" />
-      </div>
-      
-      <div className="relative z-10">
-        <Navbar />
-        <main>
-          <Hero />
-          <Problem />
-          <WhatItDoes />
-          <HowItWorks />
-          <TfoleKids />
-          <Features />
-          <WhyHalyoon />
-          <WhoItsFor />
-          <Metrics />
-          <FinalCTA />
-        </main>
-        <Footer />
-      </div>
+    <div className="min-h-screen bg-white text-foreground overflow-hidden selection:bg-primary/20 selection:text-primary">
+      <Navbar />
+      <main>
+        <Hero />
+        <div className="section-divider" />
+        <Problem />
+        <div className="section-divider" />
+        <WhatItDoes />
+        <div className="section-divider" />
+        <HowItWorks />
+        <div className="section-divider" />
+        <TfoleKids />
+        <div className="section-divider" />
+        <Features />
+        <div className="section-divider" />
+        <WhyHalyoon />
+        <div className="section-divider" />
+        <WhoItsFor />
+        <div className="section-divider" />
+        <Metrics />
+      </main>
+      <FinalCTA />
+      <Footer />
     </div>
   );
 }
