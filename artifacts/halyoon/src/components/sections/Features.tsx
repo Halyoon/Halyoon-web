@@ -3,16 +3,16 @@ import { motion, useInView } from "framer-motion";
 import { Flame, Library, UserCheck, Palette, Wand2, Film, SlidersHorizontal, RotateCcw, MapPin, Rocket } from "lucide-react";
 
 const features = [
-  { icon: Flame, title: "Viral Trend Intelligence", desc: "Real-time detection of emerging trends before they peak.", color: "#0A007E" },
-  { icon: Library, title: "Cross-Platform Channel Library", desc: "Searchable database of channels across TikTok, Reels, and Shorts.", color: "#00BC9E" },
-  { icon: UserCheck, title: "Influencer Classification", desc: "Automated tagging of creators by niche, style, and performance tier.", color: "#5755D9" },
+  { icon: Flame, title: "Viral Trend Intelligence", desc: "Real-time detection of emerging trends before they peak.", color: "#2A4F88" },
+  { icon: Library, title: "Cross-Platform Channel Library", desc: "Searchable database of channels across TikTok, Reels, and Shorts.", color: "#00FFD4" },
+  { icon: UserCheck, title: "Influencer Classification", desc: "Automated tagging of creators by niche, style, and performance tier.", color: "#2A4F88" },
   { icon: Palette, title: "Category & Style Analysis", desc: "Deep content categorization across formats, tones, and visual styles.", color: "#E85600" },
-  { icon: Wand2, title: "AI Prompt-to-Video Workflow", desc: "Turn a text prompt into a production-ready video using proven patterns.", color: "#0A007E" },
-  { icon: Film, title: "Reference-to-Video Generation", desc: "Use any viral video as a style reference to generate original content.", color: "#00BC9E" },
-  { icon: SlidersHorizontal, title: "Recommendation Optimization", desc: "Smart ranking of content formats by predicted performance.", color: "#5755D9" },
+  { icon: Wand2, title: "AI Prompt-to-Video Workflow", desc: "Turn a text prompt into a production-ready video using proven patterns.", color: "#2A4F88" },
+  { icon: Film, title: "Reference-to-Video Generation", desc: "Use any viral video as a style reference to generate original content.", color: "#00FFD4" },
+  { icon: SlidersHorizontal, title: "Recommendation Optimization", desc: "Smart ranking of content formats by predicted performance.", color: "#2A4F88" },
   { icon: RotateCcw, title: "Feedback-Based Learning Loop", desc: "Performance signals continuously refine the recommendation engine.", color: "#E85600" },
-  { icon: MapPin, title: "Arabic-First / MENA Insights", desc: "Specialized trend data and models for the Arabic-speaking market.", color: "#0A007E" },
-  { icon: Rocket, title: "Scalable Content Engine", desc: "Built to generate and manage content at enterprise scale.", color: "#00BC9E" },
+  { icon: MapPin, title: "Arabic-First / MENA Insights", desc: "Specialized trend data and models for the Arabic-speaking market.", color: "#2A4F88" },
+  { icon: Rocket, title: "Scalable Content Engine", desc: "Built to generate and manage content at enterprise scale.", color: "#00FFD4" },
 ];
 
 export default function Features() {
@@ -29,12 +29,12 @@ export default function Features() {
           transition={{ duration: 0.7 }}
           className="max-w-3xl mx-auto text-center mb-16"
         >
-          <div className="inline-block text-xs font-semibold uppercase tracking-widest px-3 py-1.5 mb-5" style={{ color: "#5755D9", background: "rgba(87,85,217,0.08)", borderRadius: "2px" }}>
+          <div className="inline-block text-xs font-semibold uppercase tracking-widest px-3 py-1.5 mb-5" style={{ color: "#2A4F88", background: "rgba(87,85,217,0.08)", borderRadius: "2px" }}>
             Platform Features
           </div>
-          <h2 className="text-4xl md:text-5xl font-bold mb-5 leading-tight" style={{ color: "#0A007E" }}>
+          <h2 className="text-4xl md:text-5xl font-bold mb-5 leading-tight" style={{ color: "#2A4F88" }}>
             Everything You Need to{" "}
-            <span className="text-transparent bg-clip-text" style={{ backgroundImage: "linear-gradient(135deg, #5755D9, #00BC9E)" }}>Own Your Niche</span>
+            <span className="text-transparent bg-clip-text" style={{ backgroundImage: "linear-gradient(135deg, #2A4F88, #00FFD4)" }}>Own Your Niche</span>
           </h2>
           <p className="text-lg text-gray-600 leading-relaxed">
             Halyoon's platform is built from the ground up to give growth teams, brands, and media businesses an unfair advantage.
@@ -54,7 +54,7 @@ export default function Features() {
               <div className="w-9 h-9 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform" style={{ background: `${feature.color}0F`, borderRadius: "2px" }}>
                 <feature.icon className="w-4 h-4" style={{ color: feature.color }} />
               </div>
-              <h3 className="text-sm font-bold mb-2 leading-snug" style={{ color: "#0A007E" }}>{feature.title}</h3>
+              <h3 className="text-sm font-bold mb-2 leading-snug" style={{ color: "#2A4F88" }}>{feature.title}</h3>
               <p className="text-xs text-gray-500 leading-relaxed">{feature.desc}</p>
             </motion.div>
           ))}

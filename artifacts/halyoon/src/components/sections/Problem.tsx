@@ -27,9 +27,9 @@ export default function Problem() {
           <div className="inline-block text-xs font-semibold uppercase tracking-widest px-3 py-1.5 mb-5" style={{ color: "#E85600", background: "rgba(232,86,0,0.08)", borderRadius: "2px" }}>
             The Problem
           </div>
-          <h2 className="text-4xl md:text-5xl font-bold mb-5 leading-tight" style={{ color: "#0A007E" }}>
+          <h2 className="text-4xl md:text-5xl font-bold mb-5 leading-tight" style={{ color: "#2A4F88" }}>
             Social Growth Is Broken for{" "}
-            <span className="text-transparent bg-clip-text" style={{ backgroundImage: "linear-gradient(135deg, #E85600, #5755D9)" }}>Most Brands</span>
+            <span className="text-transparent bg-clip-text" style={{ backgroundImage: "linear-gradient(135deg, #E85600, #2A4F88)" }}>Most Brands</span>
           </h2>
           <p className="text-lg text-gray-600 leading-relaxed">
             Creators, brands, and media companies pour resources into social content — yet channel growth remains elusive, unpredictable, and exhausting.
@@ -49,7 +49,7 @@ export default function Problem() {
               <div className="w-10 h-10 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform" style={{ background: "rgba(232,86,0,0.08)", borderRadius: "2px" }}>
                 <p.icon className="w-5 h-5" style={{ color: "#E85600" }} />
               </div>
-              <h3 className="text-sm font-bold mb-2" style={{ color: "#0A007E" }}>{p.title}</h3>
+              <h3 className="text-sm font-bold mb-2" style={{ color: "#2A4F88" }}>{p.title}</h3>
               <p className="text-sm text-gray-500 leading-relaxed">{p.desc}</p>
             </motion.div>
           ))}
@@ -60,12 +60,12 @@ export default function Problem() {
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.7, delay: 0.5 }}
           className="relative p-8 md:p-12 text-center overflow-hidden"
-          style={{ background: "#0A007E", borderRadius: "2px" }}
+          style={{ background: "#2A4F88", borderRadius: "2px" }}
         >
-          <div className="absolute inset-0 opacity-10" style={{ background: "radial-gradient(circle at 70% 50%, #00BC9E, transparent)" }} />
+          <div className="absolute inset-0 opacity-10" style={{ background: "radial-gradient(circle at 70% 50%, #00FFD4, transparent)" }} />
           <h3 className="text-2xl md:text-3xl font-bold text-white mb-3 relative z-10">
             Halyoon solves this with{" "}
-            <span className="text-transparent bg-clip-text" style={{ backgroundImage: "linear-gradient(90deg, #00BC9E, #41E9CD)" }}>Data + AI + Optimization</span>
+            <span className="text-transparent bg-clip-text" style={{ backgroundImage: "linear-gradient(90deg, #00FFD4, #41E9CD)" }}>Data + AI + Optimization</span>
           </h3>
           <p className="text-white/70 max-w-2xl mx-auto text-base relative z-10 leading-relaxed">
             A unified intelligence layer that collects viral data, classifies winning patterns, generates proven content with AI, and continuously improves through performance feedback.

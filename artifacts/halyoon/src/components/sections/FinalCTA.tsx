@@ -7,10 +7,10 @@ export default function FinalCTA() {
   const isInView = useInView(ref, { once: true, margin: "-80px" });
 
   return (
-    <section id="contact" className="py-24 px-6 relative overflow-hidden" style={{ background: "#0A007E" }}>
+    <section id="contact" className="py-24 px-6 relative overflow-hidden" style={{ background: "#1a3360" }}>
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
-        <div className="absolute top-0 right-0 w-[500px] h-[500px] rounded-full opacity-10" style={{ background: "radial-gradient(circle, #00BC9E, transparent)", transform: "translate(20%, -20%)" }} />
-        <div className="absolute bottom-0 left-0 w-[400px] h-[400px] rounded-full opacity-8" style={{ background: "radial-gradient(circle, #5755D9, transparent)", transform: "translate(-20%, 20%)" }} />
+        <div className="absolute top-0 right-0 w-[500px] h-[500px] rounded-full opacity-20" style={{ background: "radial-gradient(circle, #00FFD4, transparent)", transform: "translate(20%, -20%)" }} />
+        <div className="absolute bottom-0 left-0 w-[400px] h-[400px] rounded-full opacity-10" style={{ background: "radial-gradient(circle, #41E9CD, transparent)", transform: "translate(-20%, 20%)" }} />
         <div className="absolute inset-0" style={{ backgroundImage: "repeating-linear-gradient(0deg, transparent, transparent 39px, rgba(255,255,255,0.02) 39px, rgba(255,255,255,0.02) 40px), repeating-linear-gradient(90deg, transparent, transparent 39px, rgba(255,255,255,0.02) 39px, rgba(255,255,255,0.02) 40px)" }} />
       </div>
 
@@ -23,13 +23,13 @@ export default function FinalCTA() {
           className="max-w-4xl mx-auto text-center"
         >
           <div className="inline-flex items-center gap-2 px-4 py-2 mb-8 border" style={{ borderColor: "rgba(0,188,158,0.4)", background: "rgba(0,188,158,0.08)", borderRadius: "2px" }}>
-            <span className="w-1.5 h-1.5 rounded-full animate-pulse" style={{ background: "#00BC9E" }} />
-            <span className="text-xs font-bold uppercase tracking-widest" style={{ color: "#00BC9E" }}>Ready to Scale</span>
+            <span className="w-1.5 h-1.5 rounded-full animate-pulse" style={{ background: "#00FFD4" }} />
+            <span className="text-xs font-bold uppercase tracking-widest" style={{ color: "#00FFD4" }}>Ready to Scale</span>
           </div>
 
           <h2 className="text-4xl md:text-6xl font-bold text-white mb-6 leading-[1.1] tracking-tight">
             Build Your Next{" "}
-            <span className="text-transparent bg-clip-text" style={{ backgroundImage: "linear-gradient(135deg, #00BC9E, #41E9CD)" }}>Social Growth Engine</span>{" "}
+            <span className="text-transparent bg-clip-text" style={{ backgroundImage: "linear-gradient(135deg, #00FFD4, #41E9CD)" }}>Social Growth Engine</span>{" "}
             With Halyoon
           </h2>
 
@@ -41,7 +41,7 @@ export default function FinalCTA() {
             <a
               href="#"
               className="inline-flex items-center gap-2 px-8 py-4 text-sm font-bold text-white transition-all duration-200 hover:opacity-90 hover:-translate-y-0.5 group"
-              style={{ background: "#00BC9E", borderRadius: "50px" }}
+              style={{ background: "#00FFD4", borderRadius: "50px" }}
             >
               <Calendar className="w-5 h-5" />
               Book a Demo
@@ -62,7 +62,7 @@ export default function FinalCTA() {
           <div className="flex flex-wrap items-center justify-center gap-8 text-sm text-white/45">
             {["No commitment required", "Tailored onboarding", "For teams of any size"].map((item) => (
               <div key={item} className="flex items-center gap-2">
-                <span className="w-1.5 h-1.5 rounded-full" style={{ background: "#00BC9E" }} />
+                <span className="w-1.5 h-1.5 rounded-full" style={{ background: "#00FFD4" }} />
                 {item}
               </div>
             ))}

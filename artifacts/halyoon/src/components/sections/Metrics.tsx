@@ -3,11 +3,11 @@ import { motion, useInView } from "framer-motion";
 import { Zap, TrendingUp, Video, Brain, BarChart3 } from "lucide-react";
 
 const metrics = [
-  { icon: Zap, stat: "10x", label: "Faster Trend Discovery", desc: "Identify viral patterns hours before they hit mainstream awareness.", color: "#0A007E" },
-  { icon: TrendingUp, stat: "3–5x", label: "Channel Growth Rate", desc: "Brands using data-driven strategies grow significantly faster than organic-only teams.", color: "#00BC9E" },
-  { icon: Video, stat: "80%", label: "AI-Assisted Production", desc: "Reduce content production time with AI generation grounded in proven formats.", color: "#5755D9" },
+  { icon: Zap, stat: "10x", label: "Faster Trend Discovery", desc: "Identify viral patterns hours before they hit mainstream awareness.", color: "#2A4F88" },
+  { icon: TrendingUp, stat: "3–5x", label: "Channel Growth Rate", desc: "Brands using data-driven strategies grow significantly faster than organic-only teams.", color: "#00FFD4" },
+  { icon: Video, stat: "80%", label: "AI-Assisted Production", desc: "Reduce content production time with AI generation grounded in proven formats.", color: "#2A4F88" },
   { icon: Brain, stat: "94%", label: "Style Match Accuracy", desc: "Recommendation engine achieves high accuracy matching content style to target audience.", color: "#E85600" },
-  { icon: BarChart3, stat: "2x", label: "Optimization Cycle Speed", desc: "Feedback loops cut the time from publish to data-informed strategy update.", color: "#0A007E" },
+  { icon: BarChart3, stat: "2x", label: "Optimization Cycle Speed", desc: "Feedback loops cut the time from publish to data-informed strategy update.", color: "#2A4F88" },
 ];
 
 export default function Metrics() {
@@ -24,12 +24,12 @@ export default function Metrics() {
           transition={{ duration: 0.7 }}
           className="max-w-3xl mx-auto text-center mb-16"
         >
-          <div className="inline-block text-xs font-semibold uppercase tracking-widest px-3 py-1.5 mb-5" style={{ color: "#5755D9", background: "rgba(87,85,217,0.08)", borderRadius: "2px" }}>
+          <div className="inline-block text-xs font-semibold uppercase tracking-widest px-3 py-1.5 mb-5" style={{ color: "#2A4F88", background: "rgba(87,85,217,0.08)", borderRadius: "2px" }}>
             Outcomes
           </div>
-          <h2 className="text-4xl md:text-5xl font-bold mb-5 leading-tight" style={{ color: "#0A007E" }}>
+          <h2 className="text-4xl md:text-5xl font-bold mb-5 leading-tight" style={{ color: "#2A4F88" }}>
             The Numbers Behind{" "}
-            <span className="text-transparent bg-clip-text" style={{ backgroundImage: "linear-gradient(135deg, #5755D9, #00BC9E)" }}>Better Growth</span>
+            <span className="text-transparent bg-clip-text" style={{ backgroundImage: "linear-gradient(135deg, #2A4F88, #00FFD4)" }}>Better Growth</span>
           </h2>
           <p className="text-lg text-gray-600 leading-relaxed">
             Halyoon is designed to produce measurable, compounding improvement across every dimension of social growth.
@@ -53,7 +53,7 @@ export default function Metrics() {
               <div className="text-4xl font-black mb-2" style={{ color: metric.color }}>
                 {metric.stat}
               </div>
-              <h3 className="text-xs font-bold mb-2 leading-snug" style={{ color: "#0A007E" }}>{metric.label}</h3>
+              <h3 className="text-xs font-bold mb-2 leading-snug" style={{ color: "#2A4F88" }}>{metric.label}</h3>
               <p className="text-xs text-gray-500 leading-relaxed">{metric.desc}</p>
             </motion.div>
           ))}

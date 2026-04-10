@@ -32,12 +32,12 @@ export default function WhyHalyoon() {
           transition={{ duration: 0.7 }}
           className="max-w-3xl mx-auto text-center mb-16"
         >
-          <div className="inline-block text-xs font-semibold uppercase tracking-widest px-3 py-1.5 mb-5" style={{ color: "#0A007E", background: "rgba(10,0,126,0.06)", borderRadius: "2px" }}>
+          <div className="inline-block text-xs font-semibold uppercase tracking-widest px-3 py-1.5 mb-5" style={{ color: "#2A4F88", background: "rgba(10,0,126,0.06)", borderRadius: "2px" }}>
             Why Halyoon
           </div>
-          <h2 className="text-4xl md:text-5xl font-bold mb-5 leading-tight" style={{ color: "#0A007E" }}>
+          <h2 className="text-4xl md:text-5xl font-bold mb-5 leading-tight" style={{ color: "#2A4F88" }}>
             Not a Tool.{" "}
-            <span className="text-transparent bg-clip-text" style={{ backgroundImage: "linear-gradient(135deg, #0A007E, #5755D9, #00BC9E)" }}>An Operating System for Growth</span>
+            <span className="text-transparent bg-clip-text" style={{ backgroundImage: "linear-gradient(135deg, #2A4F88, #2A4F88, #00FFD4)" }}>An Operating System for Growth</span>
           </h2>
           <p className="text-lg text-gray-600 leading-relaxed">
             Every other product solves one piece. Halyoon integrates the entire lifecycle — from data to creation to optimization.
@@ -51,13 +51,13 @@ export default function WhyHalyoon() {
             transition={{ duration: 0.7, delay: 0.15 }}
             className="space-y-3"
           >
-            <h3 className="text-lg font-bold mb-5" style={{ color: "#0A007E" }}>The competition falls short</h3>
+            <h3 className="text-lg font-bold mb-5" style={{ color: "#2A4F88" }}>The competition falls short</h3>
             {comparisons.map((item) => (
               <div key={item.label} className="bg-gray-50 border border-gray-200 p-4" style={{ borderRadius: "2px", borderLeft: "3px solid #E85600" }}>
                 <div className="flex items-start gap-3 mb-1.5">
                   <X className="w-4 h-4 mt-0.5 flex-shrink-0" style={{ color: "#E85600" }} />
                   <div>
-                    <span className="text-sm font-semibold" style={{ color: "#0A007E" }}>{item.label}</span>
+                    <span className="text-sm font-semibold" style={{ color: "#2A4F88" }}>{item.label}</span>
                     <span className="text-xs text-gray-500 ml-2">— {item.what}</span>
                   </div>
                 </div>
@@ -71,12 +71,12 @@ export default function WhyHalyoon() {
             animate={isInView ? { opacity: 1, x: 0 } : {}}
             transition={{ duration: 0.7, delay: 0.25 }}
             className="p-7 relative overflow-hidden"
-            style={{ background: "#0A007E", borderRadius: "2px" }}
+            style={{ background: "#2A4F88", borderRadius: "2px" }}
           >
-            <div className="absolute inset-0 opacity-10" style={{ background: "radial-gradient(circle at 80% 20%, #00BC9E, transparent)" }} />
+            <div className="absolute inset-0 opacity-10" style={{ background: "radial-gradient(circle at 80% 20%, #00FFD4, transparent)" }} />
             <div className="relative z-10">
               <div className="flex items-center gap-3 mb-7">
-                <div className="w-10 h-10 flex items-center justify-center font-black text-sm" style={{ background: "rgba(0,188,158,0.2)", color: "#00BC9E", borderRadius: "2px" }}>H</div>
+                <div className="w-10 h-10 flex items-center justify-center font-black text-sm" style={{ background: "rgba(0,188,158,0.2)", color: "#00FFD4", borderRadius: "2px" }}>H</div>
                 <div>
                   <h3 className="text-base font-bold text-white">Halyoon is different</h3>
                   <p className="text-xs text-white/50">Integrated social growth infrastructure</p>
@@ -92,7 +92,7 @@ export default function WhyHalyoon() {
                     className="flex items-start gap-3"
                   >
                     <div className="w-5 h-5 flex items-center justify-center flex-shrink-0 mt-0.5" style={{ background: "rgba(0,188,158,0.2)", borderRadius: "50%" }}>
-                      <Check className="w-3 h-3" style={{ color: "#00BC9E" }} />
+                      <Check className="w-3 h-3" style={{ color: "#00FFD4" }} />
                     </div>
                     <p className="text-sm text-white/80 leading-relaxed">{item}</p>
                   </motion.div>

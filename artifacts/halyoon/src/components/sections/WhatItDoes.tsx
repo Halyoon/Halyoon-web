@@ -7,7 +7,7 @@ const pillars = [
     icon: Database,
     number: "01",
     title: "Data Layer",
-    accentColor: "#0A007E",
+    accentColor: "#2A4F88",
     bgColor: "rgba(10,0,126,0.06)",
     desc: "Continuously collects influencer, channel, and viral video data across TikTok, YouTube Shorts, and Instagram Reels — structured, labeled, and ready for intelligence extraction.",
     tags: ["TikTok", "YouTube Shorts", "Instagram Reels"],
@@ -16,7 +16,7 @@ const pillars = [
     icon: Search,
     number: "02",
     title: "Search & Recommendation Engine",
-    accentColor: "#00BC9E",
+    accentColor: "#00FFD4",
     bgColor: "rgba(0,188,158,0.06)",
     desc: "Finds similar channels, top-performing content patterns, categories, formats, and styles most likely to work — intelligently ranked for any target audience or vertical.",
     tags: ["Pattern Matching", "Category Analysis", "Style Ranking"],
@@ -25,7 +25,7 @@ const pillars = [
     icon: Video,
     number: "03",
     title: "AI Video Generation",
-    accentColor: "#5755D9",
+    accentColor: "#2A4F88",
     bgColor: "rgba(87,85,217,0.06)",
     desc: "Generates new videos based on reference videos, natural language prompts, content style and category, and selected AI model parameters — at scale.",
     tags: ["Prompt-to-Video", "Reference-Based", "Multi-Model"],
@@ -55,12 +55,12 @@ export default function WhatItDoes() {
           transition={{ duration: 0.7 }}
           className="max-w-3xl mx-auto text-center mb-16"
         >
-          <div className="inline-block text-xs font-semibold uppercase tracking-widest px-3 py-1.5 mb-5" style={{ color: "#0A007E", background: "rgba(10,0,126,0.06)", borderRadius: "2px" }}>
+          <div className="inline-block text-xs font-semibold uppercase tracking-widest px-3 py-1.5 mb-5" style={{ color: "#2A4F88", background: "rgba(10,0,126,0.06)", borderRadius: "2px" }}>
             What Halyoon Does
           </div>
-          <h2 className="text-4xl md:text-5xl font-bold mb-5 leading-tight" style={{ color: "#0A007E" }}>
+          <h2 className="text-4xl md:text-5xl font-bold mb-5 leading-tight" style={{ color: "#2A4F88" }}>
             Four Core Pillars of{" "}
-            <span className="text-transparent bg-clip-text" style={{ backgroundImage: "linear-gradient(135deg, #0A007E, #00BC9E)" }}>Social Growth Intelligence</span>
+            <span className="text-transparent bg-clip-text" style={{ backgroundImage: "linear-gradient(135deg, #2A4F88, #00FFD4)" }}>Social Growth Intelligence</span>
           </h2>
           <p className="text-lg text-gray-600 leading-relaxed">
             Each layer works in concert — from raw data collection to AI-generated output, continuously refined by performance signal.
@@ -84,7 +84,7 @@ export default function WhatItDoes() {
                 <div className="flex-1">
                   <div className="flex items-center gap-3 mb-3">
                     <span className="text-xs font-mono font-bold opacity-40" style={{ color: pillar.accentColor }}>{pillar.number}</span>
-                    <h3 className="text-lg font-bold" style={{ color: "#0A007E" }}>{pillar.title}</h3>
+                    <h3 className="text-lg font-bold" style={{ color: "#2A4F88" }}>{pillar.title}</h3>
                   </div>
                   <p className="text-gray-600 leading-relaxed text-sm mb-4">{pillar.desc}</p>
                   <div className="flex flex-wrap gap-2">

@@ -3,13 +3,13 @@ import { motion, useInView } from "framer-motion";
 import { User, Building2, Megaphone, Tv, Film, Layers, TrendingUp } from "lucide-react";
 
 const audiences = [
-  { icon: User, title: "Creators", desc: "Individual creators who want to understand what goes viral and build a consistent growing channel strategy.", color: "#0A007E" },
-  { icon: Building2, title: "Brands", desc: "Consumer and B2B brands building an authentic social presence with proven, data-backed content.", color: "#00BC9E" },
-  { icon: Megaphone, title: "Agencies", desc: "Growth agencies managing multiple client channels who need scalable intelligence and production pipelines.", color: "#5755D9" },
+  { icon: User, title: "Creators", desc: "Individual creators who want to understand what goes viral and build a consistent growing channel strategy.", color: "#2A4F88" },
+  { icon: Building2, title: "Brands", desc: "Consumer and B2B brands building an authentic social presence with proven, data-backed content.", color: "#00FFD4" },
+  { icon: Megaphone, title: "Agencies", desc: "Growth agencies managing multiple client channels who need scalable intelligence and production pipelines.", color: "#2A4F88" },
   { icon: Tv, title: "Media Companies", desc: "Digital media publishers and OTT platforms expanding their short-form content reach and engagement.", color: "#E85600" },
-  { icon: Film, title: "Studios", desc: "Production studios building IP-driven channels and scaling output through AI-assisted creation.", color: "#0A007E" },
-  { icon: Layers, title: "Vertical Products", desc: "Teams building niche media products — like Tfole Kids — powered by Halyoon's full stack.", color: "#00BC9E" },
-  { icon: TrendingUp, title: "Content Growth Teams", desc: "In-house teams inside companies seeking a systematic, AI-powered approach to social channel growth.", color: "#5755D9" },
+  { icon: Film, title: "Studios", desc: "Production studios building IP-driven channels and scaling output through AI-assisted creation.", color: "#2A4F88" },
+  { icon: Layers, title: "Vertical Products", desc: "Teams building niche media products — like Tfole Kids — powered by Halyoon's full stack.", color: "#00FFD4" },
+  { icon: TrendingUp, title: "Content Growth Teams", desc: "In-house teams inside companies seeking a systematic, AI-powered approach to social channel growth.", color: "#2A4F88" },
 ];
 
 export default function WhoItsFor() {
@@ -26,12 +26,12 @@ export default function WhoItsFor() {
           transition={{ duration: 0.7 }}
           className="max-w-3xl mx-auto text-center mb-16"
         >
-          <div className="inline-block text-xs font-semibold uppercase tracking-widest px-3 py-1.5 mb-5" style={{ color: "#00BC9E", background: "rgba(0,188,158,0.08)", borderRadius: "2px" }}>
+          <div className="inline-block text-xs font-semibold uppercase tracking-widest px-3 py-1.5 mb-5" style={{ color: "#00FFD4", background: "rgba(0,188,158,0.08)", borderRadius: "2px" }}>
             Who It's For
           </div>
-          <h2 className="text-4xl md:text-5xl font-bold mb-5 leading-tight" style={{ color: "#0A007E" }}>
+          <h2 className="text-4xl md:text-5xl font-bold mb-5 leading-tight" style={{ color: "#2A4F88" }}>
             Built for Everyone Who Wants to{" "}
-            <span className="text-transparent bg-clip-text" style={{ backgroundImage: "linear-gradient(135deg, #00BC9E, #0A007E)" }}>Win on Social</span>
+            <span className="text-transparent bg-clip-text" style={{ backgroundImage: "linear-gradient(135deg, #00FFD4, #2A4F88)" }}>Win on Social</span>
           </h2>
           <p className="text-lg text-gray-600 leading-relaxed">
             From individual creators to enterprise media companies — Halyoon scales to meet any team where they are.
@@ -51,7 +51,7 @@ export default function WhoItsFor() {
               <div className="w-10 h-10 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform" style={{ background: `${audience.color}0F`, borderRadius: "2px" }}>
                 <audience.icon className="w-5 h-5" style={{ color: audience.color }} />
               </div>
-              <h3 className="text-sm font-bold mb-2" style={{ color: "#0A007E" }}>{audience.title}</h3>
+              <h3 className="text-sm font-bold mb-2" style={{ color: "#2A4F88" }}>{audience.title}</h3>
               <p className="text-sm text-gray-500 leading-relaxed">{audience.desc}</p>
             </motion.div>
           ))}
