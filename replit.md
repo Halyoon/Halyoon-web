@@ -25,3 +25,21 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 - `pnpm --filter @workspace/api-server run dev` — run API server locally
 
 See the `pnpm-workspace` skill for workspace structure, TypeScript setup, and package details.
+
+## Artifacts
+
+### halyoon (react-vite, previewPath: /)
+A full premium landing page for **Halyoon** — a data-driven social growth engine startup.
+
+**Features:**
+- Dark premium theme (deep space-black + electric blue + cyan accent)
+- 12 full sections: Navbar, Hero, Problem, What It Does, How It Works, Tfole Kids Use Case, Features, Why Halyoon, Who It's For, Metrics, Final CTA, Footer
+- Framer Motion animations with scroll-triggered reveals
+- Glassmorphism card design
+- Dashboard mockup in hero with animated trend signals
+- Fully responsive (mobile + desktop)
+- No backend required — pure frontend
+
+**Component structure:**
+- `src/pages/Home.tsx` — main page
+- `src/components/sections/` — one file per section
