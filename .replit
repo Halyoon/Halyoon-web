@@ -30,3 +30,8 @@ externalPort = 80
 [[ports]]
 localPort = 26096
 externalPort = 3000
+
+[userenv]
+
+[userenv.shared]
+SUPABASE_URL = "https://tkyzzpeknlwrzgtlloaw.supabase.co"
