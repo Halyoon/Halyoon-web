@@ -28,6 +28,14 @@ if (!basePath) {
 
 export default defineConfig({
   base: basePath,
+  define: {
+    "import.meta.env.VITE_SUPABASE_URL": JSON.stringify(
+      process.env.SUPABASE_URL || ""
+    ),
+    "import.meta.env.VITE_SUPABASE_ANON_KEY": JSON.stringify(
+      process.env.SUPABASE_ANON_KEY || ""
+    ),
+  },
   plugins: [
     react(),
     tailwindcss(),
@@ -62,6 +70,14 @@ export default defineConfig({
     port,
     host: "0.0.0.0",
     allowedHosts: true,
+    proxy: {
+      [`${basePath}api`]: {
+        target: `http://localhost:8080`,
+        changeOrigin: true,
+        rewrite: (path: string) =>
+          path.replace(new RegExp(`^${basePath.replace(/\//g, "\\/")}api`), "/api"),
+      },
+    },
     fs: {
       strict: true,
       deny: ["**/.*"],

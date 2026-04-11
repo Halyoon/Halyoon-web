@@ -1,5 +1,6 @@
 import app from "./app";
 import { logger } from "./lib/logger";
+import { setupSupabaseTable } from "./lib/setup-supabase";
 
 const rawPort = process.env["PORT"];
 
@@ -22,4 +23,5 @@ app.listen(port, (err) => {
   }
 
   logger.info({ port }, "Server listening");
+  setupSupabaseTable().catch((e) => logger.error(e, "Supabase setup error"));
 });
